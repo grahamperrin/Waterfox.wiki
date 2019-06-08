@@ -1,0 +1,1 @@
+A complement to the primary wiki at https://github.com/MrAlex94/Waterfox/wiki
