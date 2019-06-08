@@ -554,4 +554,5 @@ E&OE. Not intended to be comprehensive.
 Origins: 
 
 1. <https://www.reddit.com/comments/87cmcu/-/e1eyemc/?context=1> "…  a list of prior downloads, but none of the downloads actually work, error says _cannot read source file_" – need to remove the Internet Archive Wayback Machine part of the link to each download
-2. https://github.com/MrAlex94/Waterfox/issues/418#issuecomment-401091893 – moved from there, to here (GitHub wiki pages are easier to edit, and refer to, than comments).
+2. https://github.com/MrAlex94/Waterfox/issues/418#issuecomment-401091893 – moved from there, to here (GitHub wiki pages are easier to edit, and refer to, than comments)
+3. https://gist.github.com/grahamperrin/6dbf1b7f708ffe6b61d183f569ab3575 (Waterfox 56 change logs and announcements)
