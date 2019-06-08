@@ -1,0 +1,557 @@
+## 4
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%204.0%20Setup.exe
+
+### 4.0.1
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%204.0.1%20Setup.exe
+
+## 5
+
+### beta
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%205.0b1%20Setup.exe
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%205.0b2%20Setup.exe
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%205.0b3%20Setup.exe
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%205.0b7%20Setup.exe
+
+### release
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%205.0%20Setup.exe
+
+## 6
+
+### release candidates
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%206.0rc1%20Setup.exe
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%206.0rc2%20Setup.exe
+
+### release
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%206.00%20Setup.exe
+
+### 6.0.1
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%206.0.1%20Setup.exe
+
+## 7
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%207.0%20Setup.exe
+
+## 8
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%208.0%20Setup.exe
+
+## 9
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%209.0%20Setup.exe
+
+## 10
+
+### 10.0.1
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2010.0.1%20Setup.exe
+
+### 10.0.2
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2010.0.2%20Setup.exe
+
+## 12
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2012.0%20Setup.exe
+
+## 13
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2013%20PL1%20Setup.exe
+
+## 14
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2014.0%20Setup.exe
+
+### 14.0.2
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2014.0.2%20Setup.exe
+
+## 15
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2015.0%20Setup.exe
+
+## 16
+
+### 16.0.1
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2016.0.1%20Setup.exe
+
+## 18
+
+### 18.0.1
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2018.0.1%20Setup.exe
+
+## 24
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2024.0%20Setup.exe
+
+## 26
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2026.0%20Setup.exe
+
+## 27
+
+### 27.0.2
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2027.0.2%20Setup.exe
+
+## 30
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2030.0%20Setup.exe
+
+
+## 31
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2031.0%20Setup.exe
+
+## 32
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2032%20Setup.exe
+
+### 32.0.3
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2032.0.3%20Setup.exe
+
+## 33
+
+### 33.0.2
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2033.0.2%20Setup.exe
+
+## 34
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2034.0%20Setup.exe
+
+### 34.0.1
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2034.0.1%20Setup-1.exe
+
+## 35
+
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2035.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2035.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_35.0_English.paf.exe
+
+### 35.0.1
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2035.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2035.0.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_35.0.1_English.paf.exe
+
+## 36
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2036.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2036.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_36.0_English.paf.exe
+
+### 36.0.1
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2036.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2036.0.1%20Setup-1.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_36.0.1_English.paf.exe
+
+### 36.0.4
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2036.0.4%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2036.0.4%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_36.0.4_English.paf.exe
+
+## 37
+
+### 37.0.1
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2037.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2037.0.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_37.0.1_English.paf.exe
+
+### 37.0.2
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2037.0.2%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2037.0.2%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_37.0.2_English.paf.exe
+
+## 38
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2038.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2038.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_38.0_English.paf.exe
+
+### 38.0.1
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2038.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2038.0.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_38.0.1_English.paf.exe
+
+### 38.1.0
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2038.1.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2038.1.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_38.1.0_English.paf.exe
+
+## 39.0
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2039.0%20Setup.dmg
+
+## 40
+
+### 40.0.2
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2040.0.2%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2040.0.2%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_40.0.2_English.paf.exe
+
+### 40.0.3
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2040.0.3%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2040.0.3%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_40.0.3_English.paf.exe
+
+### 40.1.0
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2040.1.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2040.1.0%20Setup.exe
+- Windows (supplemental) https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2040.1.0%20Setup-1.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_40.1.0_English.paf.exe
+
+## 43
+
+### 43.0.1
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2043.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2043.0.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_43.0.1_English.paf.exe
+
+### 43.0.4
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2043.0.4%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2043.0.4%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_43.0.4_English.paf.exe
+
+## 44
+
+### 44.0.2
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2044.0.2%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2044.0.2%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_44.0.2_English.paf.exe
+
+### 44.0.3
+
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2044.0.3%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_44.0.3_English.paf.exe
+
+## 46.0
+
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_46.0.0_English.paf.exe
+
+### 46.0.1
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2046.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2046.0.1%20Setup.exe
+
+### 46.0.2
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2046.0.2%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2046.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_46.0.2_English.paf.exe
+
+## 47
+
+#### 47.0.1
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2047.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2047.0.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_47.0.1_English.paf.exe
+
+### 48.0
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2048.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2048.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_48.0.0_English.paf.exe
+
+#### 48.0.1
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2048.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2048.0.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_48.0.1_English.paf.exe
+
+### 49
+
+#### 49.0.2
+
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2049.0.2.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2049.0.2%20Setup-1.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_49.0.2_English.paf.exe
+
+### 50.0
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-50.0.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2050.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2050.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_50.0.0_English.paf.exe
+
+#### 50.0.1
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-50.0.1.en-US.linux-x86_64.tar.bz2
+
+#### 50.0.2
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-50.0.2.en-US.linux-x86_64.tar.bz2
+
+## 51.0
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-51.0.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2051.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2051.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_51.0.0_English.paf.exe
+
+### 51.0.1
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-51.0.1.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2051.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2051.0.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_51.0.1_English.paf.exe
+
+### 52.0
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-52.0.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2052.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2052.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_52.0.0_English.paf.exe
+
+### 52.0.1
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-52.0.1.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2052.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2052.0.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_52.0.1_English.paf.exe
+
+### 52.0.2
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-52.0.2.en-US.linux-x86_64-1.tar.bz2
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2052.0.2%20Setup-1.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_52.0.2_English.paf.exe
+
+## 53.0
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-53.0.en-US.linux-x86_64.tar.bz2
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2053.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_53.0.0_English.paf.exe
+
+### 53.0.1
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-53.0.1.en-US.linux-x86_64.tar.bz2
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2053.0.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_53.0.1_English.paf.exe
+
+### 53.0.3
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-53.0.3.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2053.0.3%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2053.0.3%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_53.0.3_English.paf.exe
+
+## 54.0
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-54.0.en-US.linux-x86_64.tar.bz2
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2054.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_54.0.0_English.paf.exe
+
+### 54.0.1
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-54.0.1.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2054.0.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2054.0.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_54.0.1_English.paf.exe
+
+## 55
+
+### 55.0.2
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-55.0.2.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2055.0.2%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2055.0.2%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_55.0.2_English.paf.exe
+
+### 55.2.2
+
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-55.2.2.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2055.2.2%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2055.2.2%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_55.2.2_English.paf.exe
+
+## 56
+
+- [announcements (56–56.0.4)](https://www.waterfox.net/blog/waterfox-56.0-release-download/) (2017-11-30 – 2018-02-01)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.0.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.0_English.paf.exe
+
+### 56.0.3
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.0.2...56.0.3) (2018-01-11)
+
+### 56.0.4
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.0.3...56.0.4) (2018-02-02)
+
+### 56.1.0
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.0.4...56.1.0)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.1.0-release-download/) (2018-03-26) 
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.1.0.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.1.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.1.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.1.0_English.paf.exe
+
+### 56.2.0
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.1.0...56.2.0)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.0-release-download/) (… _Tested a new way to keep Waterfox components up to date_ …) (2018-05-16)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.0.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.0%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.0%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.0_English.paf.exe
+
+### 56.2.1
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.0...56.2.1)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.1-release-download/) (2018-06-14)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.1.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.1%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.1%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.1_English.paf.exe
+
+### 56.2.2
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.1...56.2.2)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.2-release-download/) (2018-07-14)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.2.en-US.linux-x86_64.tar.bz2 SHA-256 `224b759424a268693215567e047f84196bf0c8b761dc90e9a78991dd8d9f7e5a`
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.2%20Setup.dmg SHA-256 `85ee47caa94e0fcbe0a8e0e24a219392ac3b0c1817c01665819d2ed984f8bda7`
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.2%20Setup.exe SHA-256 `f0bb6a5cc957e7ce0c9b8999d1d607e8d15d4aa437e73aa2313257a26d80ecbe`
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.2_English.paf.exe SHA-256 `db47aa7775c77aeabacf85e5bfa954ccc65f1d14554b2d80b396fc8d76f3c015`
+
+### 56.2.3
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.2...56.2.3)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.3-release-download/) (2018-09-14)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.3.en-US.linux-x86_64.tar.bz2
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.3%20Setup.dmg
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.3%20Setup.exe
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.3_English.paf.exe
+
+### 56.2.4
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.3...56.2.4)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.4-release-download/) (2018-10-09)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.4.en-US.linux-x86_64.tar.bz2 SHA256 `ab02e88508accaf0f7c1cf75c2a59892d8091ae48fa8bd54fd3889e27a3f2627`
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.4%20Setup.dmg SHA256 `540b7ff80aa31494a32f1df07b694e4399cfe92d11ffb0f74cde85739af37a89`
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.4%20Setup.exe SHA256 `075193608495547eca6678d37cbad3b73301328d775d37240590cc40236e68a1`
+
+### 56.2.5
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.4...56.2.5)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.5-release-download/) (2018-10-31)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.5.en-US.linux-x86_64.tar.bz2 SHA256 `8ab6d21023a53aab32ec09dd3b483a4fcd2c6286a276f3b68badcd522295c911`
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.5%20Setup.dmg SHA256 `57f09c442614b46e25b7cc47381f88cb0f2d6dc44fbcf70b73f038942656bcf6`
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.5%20Setup.exe SHA256 `74c3c8be32cd8112ca8bb10ab0b49c239fef4dcd00eade2bfec1c9c6d2a96b78`
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.5_English.paf.exe SHA256 `0cdad0c945180c1c0546ef2c02747fd0790e93dac62b0fd84909dcbbb4199d32`
+
+### 56.2.6
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.5...56.2.6)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.6-release-download/) (2018-12-18)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.6.en-US.linux-x86_64.tar.bz2 SHA256 `c41819cbf9f322dcd145facfee30676b36d52b5aac0f510c4b48608c760a7f15`
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.6%20Setup.dmg SHA256 `8d6beb321c36f1cfbcb1afd2247357bb9cab51bc5c55350cc79a2f01659501b0`
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.6%20Setup.exe SHA256 `a6a010673ed80fc77c8f541d987dbc2e8d4a2d80099bd57b0952126640eebcd4`
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.6_English.paf.exe SHA256 `eddda5fe59d9aa916b8a93f2b7be1bdd384987c0241e66f79c202e33c9901f6d`
+
+### 56.2.7
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.6...56.2.7)
+- [announcements (56.2.7–56.2.7.1)](https://www.waterfox.net/blog/waterfox-56.2.7-release-download/) (2019-01-30)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.7.en-US.linux-x86_64.tar.bz2 SHA256 `098f77a4f411462e19cc4bda11b2fefc0d38f809e4ed2b996489ab5becea228b`
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.7%20Setup.dmg SHA256 `4a92b4f422165c71a49ac9989212501e50e90dd5612fdab0147b23d6dc2c6000`
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.7%20Setup.exe SHA256 `266c10289992f290beb94d004ae6496596f62767080a664ca9397c99410b7ded`
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.7_English.paf.exe SHA256 `7cbae9a56bf16ca55a485f170ca9bdfafcceac4dcc6706b27091ec17652e129b`
+
+### 56.2.7.1
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.7...56.2.7.1) (2019-02-01)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.7.1.en-US.linux-x86_64.tar.bz2 SHA256 `4594c9dc2dc69551a2e49eda715d196a708496c592bb36223cbc489e2e856fda`
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.7.1%20Setup.dmg SHA256 `72295f460e24c8c02b0a3aa721dbead8e7c4b271299d4deef35fc3a9b854245d`
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.7.1%20Setup.exe SHA256 `69ebee9d705d477a0fbf86846fa834dfc9ced4e394570d9bb63ed0b9e91278d2`
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.7.1_English.paf.exe SHA256 `1b61c844bea5e4f5379c2be194cff63c5f62aca83442b559acaeb09581983923`
+
+### 56.2.8
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.7.1...56.2.8)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.8-release-download/) (2019-03-14)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.8.en-US.linux-x86_64.tar.bz2 SHA256 `74d82e0c2cd5337107790b74501ba2244017e6850361c31db4fdc27ec8075855`
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.8%20Setup.dmg SHA256 `292e2d6b969798df94be27a1aa35b769fe7870b39d496dd97f0d4ce296065c8a`
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.8%20Setup.exe SHA256 `0a0021778cdd70b6cb6d5b34082f4f2f7232c7690b523914b285c2f70fa6d211`
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.8_English.paf.exe SHA256 `14000f01b875e16357c6cf3f7b31cd6a07697dc8c9bfa80f194ee7e1cf6f6bbb`
+
+### 56.2.9
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.8...56.2.9)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.9-release-download/) (2019-04-19)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.9.en-US.linux-x86_64.tar.bz2 SHA256 `15126c4f69d539ae6b8b3c79fab0b377dc1dc1a26cd76c6c871ec709350109af`
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.9%20Setup.dmg SHA256 `9cad039a395cc42edaf889f30426fbae07a259cf239afd8eb3d69a443dc1e982`
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.9%20Setup.exe SHA256 `7d5fb0e53bcfe5ed38b5543f7660a83a7924d6867ea0d6a52b80c23340af793b`
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.9_English.paf.exe SHA256 `84fd853c31aab16ac6607d0145da64c1db77370e5a7c5082ba8b55770d77b940`
+
+### 56.2.10
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.9...56.2.10)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.10-release-download/) (2019-05-17)
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.10.en-US.linux-x86_64.tar.bz2 SHA256 `94f3ec5b38b8e75ba49418cd0a0cc2cbe4937fc55ff34c6f5c13cab6049ad59e`
+- Linux (supplemental) https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.10.en-US.linux-x86_64-1.tar.bz2 SHA256 `48bec99401ea00aaffc97fd77626d69d708ffd39a5aff6801f01f46a7d38f5c0`
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.10%20Setup.dmg SHA256 `7c75729f186d4467d8c85aea12f0ae2142b295a5f3f51ae33c961c3ad6e35142`
+- macOS (supplemental) https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.10%20Setup-1.dmg SHA256 `ecc56b98e56bc012e0522d13436f4f59817d7a99cd93afe1c79fa8ae5d42f11e`
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.10%20Setup.exe SHA256 `11a6283ea313b15c460c445c686c25e2fcd0bf392045d306a01bf5eed99c9d7b`
+- Windows (supplemental) https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.10%20Setup-2.exe SHA256 `d0f194b38d9914b06d8fa2ef825167e342639e4f5a6a4b0174fb8ffbaf8f4a02`
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.10_English.paf.exe SHA256 `e52042f54577b35200ada12c2566baa4e4d55175fa268b8b5c00516a2bbe1c59`
+- Windows (portable, supplemental) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.10_English-2.paf.exe SHA256 `2d2fe4dffb833e3c24f604ce5c1f883df6a3849cf40a3a513f0745b9c3c85bd4`
+
+### 56.2.10.1
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.10...56.2.10.1)
+- [tweet](https://twitter.com/Waterfoxproject/status/1137003269472100352) (2019-06-07)
+- Linux `https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.10.1.en-US.linux-x86_64.tar.bz2` not yet found
+- macOS `https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.10.1%20Setup.dmg` not yet found
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.10.1%20Setup.exe SHA256 `88847cad12198170ce0369e22ae7e5a49085b724b05bcae7b99857e17e5e549c`
+- Windows (portable) `https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.10.1_English.paf.exe` not yet found
+
+## master
+
+- https://github.com/MrAlex94/Waterfox/compare/56.2.10.1...master
+
+## 68
+
+- [documentation announcement](https://twitter.com/Waterfoxproject/status/1123632538231164929) (pre-alpha)
+
+### 68.0a1
+
+- [announcement](https://www.waterfox.net/blog/waterfox-68.0a1-release-download/)
+- Linux https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/Linux/waterfox-68.0a1.en-US.linux-x86_64.tar.bz2 SHA256 `6ed7b01d35e8ffa7cc6a238afce7f654aae64683ff47aa77d40f78acd7151c45`
+- macOS https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/Darwin/Waterfox%2068.0a1%20Setup.dmg SHA256 `58bcf2094c2f86f45d6de13d18faef0d9dc98b5aa6b6cc4da17aa7cfc519a059`
+- Windows https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/WINNT/Waterfox%2068.0a1%20Setup.exe SHA256 `129dd3662c189e64c0de7a4a7f7040f4472e73dbe0549e513d8ec5614c0a681d`
+
+## Notes
+
+E&OE. Not intended to be comprehensive. 
+
+Origins: 
+
+1. <https://www.reddit.com/comments/87cmcu/-/e1eyemc/?context=1> "…  a list of prior downloads, but none of the downloads actually work, error says _cannot read source file_" – need to remove the Internet Archive Wayback Machine part of the link to each download
+2. https://github.com/MrAlex94/Waterfox/issues/418#issuecomment-401091893 – moved from there, to here (GitHub wiki pages are easier to edit, and refer to, than comments).
