@@ -530,7 +530,7 @@
 - Linux `https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.10.1.en-US.linux-x86_64.tar.bz2` not yet found
 - macOS `https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.10.1%20Setup.dmg` not yet found
 - Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.10.1%20Setup.exe SHA256 `88847cad12198170ce0369e22ae7e5a49085b724b05bcae7b99857e17e5e549c`
-- Windows (portable) `https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.10.1_English.paf.exe` not yet found
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.10.1_English.paf.exe SHA256 `ab7123c68ba7a0881f68e1b6557abaa866759f6aee0b54aa2835f7047c6b27c8`
 
 ## master
 
