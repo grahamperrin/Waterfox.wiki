@@ -43,7 +43,7 @@ As root, with a 13.0-CURRENT jail named _head_:
 
 ## After installing 56.2.11
 
-Under https://github.com/MrAlex94/Waterfox/blob/3d735123dd028d1b306cfb0031a4099e3ed4f87f/modules/libpref/init/all.js#L30 there is no `#ifdef XP_UNIX` so be prepared to manually create user agent overrides. 
+Under https://github.com/MrAlex94/Waterfox/blob/11a3012d04715ee371a1d1a5909871f6c26e1e69/modules/libpref/init/all.js#L30 there is no `#ifdef XP_UNIX` so be prepared to manually create user agent overrides. 
 
 ## Special thanks
 
