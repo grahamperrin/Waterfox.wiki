@@ -1,4 +1,4 @@
-## Using [poudriere](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/ports-poudriere.html) to build non-maintained [www/waterfox](https://www.freshports.org/www/waterfox/) 56.2.10.1
+## Using [poudriere](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/ports-poudriere.html) to build non-maintained [www/waterfox](https://www.freshports.org/www/waterfox/) 56.2.11
 
 As root, with a 13.0-CURRENT jail named _head_: 
 
@@ -8,7 +8,7 @@ As root, with a 13.0-CURRENT jail named _head_:
 4. `echo 'USE_MOZILLA += -vpx' > www/waterfox/Makefile.local`
 5. `sed -i '' 's/www\/waterfox/#\ www\/waterfox/' MOVED`
 6. `grep 2018-09-29 MOVED`
-7. `sed -i '' 's/56\.2\.3/56.2.10.1/; /PORTREVISION/d' www/waterfox/Makefile`
+7. `sed -i '' 's/56\.2\.3/56.2.11/; /PORTREVISION/d' www/waterfox/Makefile`
 8. `make makesum -C www/waterfox`
 9. **note** any vulnerability – refer to https://vuxml.freebsd.org/freebsd/pkg-waterfox.html
 10. `make DISABLE_VULNERABILITIES=yes makesum -C www/waterfox`
