@@ -41,7 +41,7 @@ As root, with a 13.0-CURRENT jail named _head_:
 - Mozilla bug [1466606 - Crash in mozilla::Maybe<T>::ref (from TrackBuffersManager::GetNextRandomAccessPoint)](https://bugzilla.mozilla.org/show_bug.cgi?id=1466606)
 - https://github.com/MrAlex94/Waterfox/commit/530933a750573b3bb2fa2f236b7a0376f0b411d6 and https://github.com/MrAlex94/Waterfox/commit/bc0a41faa1c62cb8daf29a12708a02478dd11330 (committed 2019-06-05)
 
-## After installing 56.2.10.1
+## After installing 56.2.11
 
 Under https://github.com/MrAlex94/Waterfox/blob/3d735123dd028d1b306cfb0031a4099e3ed4f87f/modules/libpref/init/all.js#L30 there is no `#ifdef XP_UNIX` so be prepared to manually create user agent overrides. 
 
