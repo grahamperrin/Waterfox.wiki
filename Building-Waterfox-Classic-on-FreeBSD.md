@@ -1,4 +1,4 @@
-## Using [poudriere](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/ports-poudriere.html) to build non-maintained [www/waterfox](https://www.freshports.org/www/waterfox/) 56.2.11
+## Using [poudriere](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/ports-poudriere.html) to build non-maintained [www/waterfox](https://www.freshports.org/www/waterfox/) 56.2.10.1
 
 As root, with a 13.0-CURRENT jail named _head_: 
 
@@ -8,7 +8,7 @@ As root, with a 13.0-CURRENT jail named _head_:
 4. `echo 'USE_MOZILLA += -vpx' > www/waterfox/Makefile.local`
 5. `sed -i '' 's/www\/waterfox/#\ www\/waterfox/' MOVED`
 6. `grep 2018-09-29 MOVED`
-7. `sed -i '' 's/56\.2\.3/56.2.11/; /PORTREVISION/d' www/waterfox/Makefile`
+7. `sed -i '' 's/56\.2\.3/56.2.10.1/; /PORTREVISION/d' www/waterfox/Makefile`
 8. `make makesum -C www/waterfox`
 9. **note** any vulnerability – refer to https://vuxml.freebsd.org/freebsd/pkg-waterfox.html
 10. `make DISABLE_VULNERABILITIES=yes makesum -C www/waterfox`
@@ -41,7 +41,7 @@ As root, with a 13.0-CURRENT jail named _head_:
 - Mozilla bug [1466606 - Crash in mozilla::Maybe<T>::ref (from TrackBuffersManager::GetNextRandomAccessPoint)](https://bugzilla.mozilla.org/show_bug.cgi?id=1466606)
 - https://github.com/MrAlex94/Waterfox/commit/530933a750573b3bb2fa2f236b7a0376f0b411d6 and https://github.com/MrAlex94/Waterfox/commit/bc0a41faa1c62cb8daf29a12708a02478dd11330 (committed 2019-06-05)
 
-## After installing 56.2.11
+## After installing
 
 Under https://github.com/MrAlex94/Waterfox/blob/11a3012d04715ee371a1d1a5909871f6c26e1e69/modules/libpref/init/all.js#L30 there is no `#ifdef XP_UNIX` so be prepared to manually create user agent overrides. 
 
