@@ -23,31 +23,37 @@ As root, with a 13.0-CURRENT jail named _head_:
 
 `patch-config-baseconfig.mk`
 
+- https://svnweb.freebsd.org/ports/head/www/waterfox/files/patch-config-baseconfig.mk?view=markup&pathrev=480899
 - fails to apply cleanly (56.2.12)
 
 `patch-bug1395486`
 
 - Mozilla bug [1395486 - The .txt files are printed wrong](https://bugzilla.mozilla.org/show_bug.cgi?id=1395486)
+- https://svnweb.freebsd.org/ports/head/www/waterfox/files/patch-bug1395486?view=markup&pathrev=480899
 - https://github.com/MrAlex94/Waterfox/pull/777 (merged)
 
 `patch-bug1433747`
 
 - Mozilla bug [1433747 - --enable-rust-simd fails to build for -C target-cpu with AVX2](https://bugzilla.mozilla.org/show_bug.cgi?id=1433747)
-- fails to apply cleanly – I can't tell why, maybe a result of the Rust-related changes at https://github.com/MrAlex94/waterfox/compare/56.2.11...56.2.12
+- https://svnweb.freebsd.org/ports/head/www/waterfox/files/patch-bug1433747?view=markup&pathrev=480899
+- fails to apply cleanly (56.2.12) – I can't tell why, maybe https://github.com/MrAlex94/Waterfox/pull/1043 (merged) made this patch redundant.
 
 `patch-bug1447519`
 
 - Mozilla bug [1447519 - gfx.webrender.all could imply gfx.canvas.azure.accelerated:true on Linux](https://bugzilla.mozilla.org/show_bug.cgi?id=1447519)
+- https://svnweb.freebsd.org/ports/head/www/waterfox/files/patch-bug1447519?view=markup&pathrev=480899
 - fails to apply cleanly
 
 `patch-bug1453127`
 
 - intended to address vulnerability [CVE-2018-5156](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-5156)
+- https://svnweb.freebsd.org/ports/head/www/waterfox/files/patch-bug1453127?view=markup&pathrev=480899
 - set aside to prevent obscure crashing bug https://github.com/MrAlex94/Waterfox/issues/767
 
 `patch-bug1466606`
 
 - Mozilla bug [1466606 - Crash in mozilla::Maybe<T>::ref (from TrackBuffersManager::GetNextRandomAccessPoint)](https://bugzilla.mozilla.org/show_bug.cgi?id=1466606)
+- https://svnweb.freebsd.org/ports/head/www/waterfox/files/patch-bug1466606?view=markup&pathrev=480899
 - https://github.com/MrAlex94/Waterfox/commit/530933a750573b3bb2fa2f236b7a0376f0b411d6 and https://github.com/MrAlex94/Waterfox/commit/bc0a41faa1c62cb8daf29a12708a02478dd11330 (committed 2019-06-05)
 
 ## After installing
