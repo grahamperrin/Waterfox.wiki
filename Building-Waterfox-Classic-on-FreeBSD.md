@@ -1,4 +1,4 @@
-## Using [poudriere](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/ports-poudriere.html) to build non-maintained [www/waterfox](https://www.freshports.org/www/waterfox/) 56.2.10.1
+## Using [poudriere](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/ports-poudriere.html) to build non-maintained [www/waterfox](https://www.freshports.org/www/waterfox/) 56.2.12
 
 As root, with a 13.0-CURRENT jail named _head_: 
 
@@ -8,12 +8,12 @@ As root, with a 13.0-CURRENT jail named _head_:
 4. `echo 'USE_MOZILLA += -vpx' > www/waterfox/Makefile.local`
 5. `sed -i '' 's/www\/waterfox/#\ www\/waterfox/' MOVED`
 6. `grep 2018-09-29 MOVED`
-7. `sed -i '' 's/56\.2\.3/56.2.10.1/; /PORTREVISION/d' www/waterfox/Makefile`
+7. `sed -i '' 's/56\.2\.3/56.2.12/; /PORTREVISION/d' www/waterfox/Makefile`
 8. `make makesum -C www/waterfox`
 9. **note** any vulnerability – refer to https://vuxml.freebsd.org/freebsd/pkg-waterfox.html
 10. `make DISABLE_VULNERABILITIES=yes makesum -C www/waterfox`
 11. `mkdir -p www/waterfox/files/setaside/`
-12. `find www/waterfox/files \( -name "patch-bug1395486" -or -name "patch-bug1447519" -or -name "patch-bug1453127" -or -name "patch-bug1466606" \) -exec mv {} www/waterfox/files/setaside/ \;`
+12. `find www/waterfox/files \( -name "patch-config-baseconfig.mk" -or -name "patch-bug1395486" -or -name "patch-bug1433747" -or -name "patch-bug1447519" -or -name "patch-bug1453127" -or -name "patch-bug1466606" \) -exec mv {} www/waterfox/files/setaside/ \;`
 13. `ls -hl www/waterfox/files/setaside/`
 14. **note** the settting aside of patches
 15. **patch** `/usr/local/poudriere/ports/default/Mk/bsd.gecko.mk` as shown at https://lists.freebsd.org/pipermail/freebsd-gecko/2019-April/009256.html
@@ -21,10 +21,19 @@ As root, with a 13.0-CURRENT jail named _head_:
 
 ### Patches set aside
 
+`patch-config-baseconfig.mk`
+
+- fails to apply cleanly (56.2.12)
+
 `patch-bug1395486`
 
 - Mozilla bug [1395486 - The .txt files are printed wrong](https://bugzilla.mozilla.org/show_bug.cgi?id=1395486)
 - https://github.com/MrAlex94/Waterfox/pull/777 (merged)
+
+`patch-bug1433747`
+
+- Mozilla bug [1433747 - --enable-rust-simd fails to build for -C target-cpu with AVX2](https://bugzilla.mozilla.org/show_bug.cgi?id=1433747)
+- fails to apply cleanly – I can't tell why, maybe a result of the Rust-related changes at https://github.com/MrAlex94/waterfox/compare/56.2.11...56.2.12
 
 `patch-bug1447519`
 
@@ -43,7 +52,7 @@ As root, with a 13.0-CURRENT jail named _head_:
 
 ## After installing
 
-Under https://github.com/MrAlex94/Waterfox/blob/11a3012d04715ee371a1d1a5909871f6c26e1e69/modules/libpref/init/all.js#L30 there is no `#ifdef XP_UNIX` so be prepared to manually create user agent overrides. 
+Under https://github.com/MrAlex94/Waterfox/blob/11a3012d04715ee371a1d1a5909871f6c26e1e69/modules/libpref/init/all.js#L30 there is no `#ifdef XP_UNIX` so be prepared to manually create user agent overrides (I use [Custom UserAgent String](https://addons.mozilla.org/addon/custom-user-agent-revived/)). 
 
 ## Special thanks
 
