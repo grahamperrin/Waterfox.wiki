@@ -543,10 +543,10 @@
 
 - [change log](https://github.com/MrAlex94/waterfox/compare/56.2.11...56.2.12)
 - [announcement](https://www.waterfox.net/blog/waterfox-56.2.12-release-download/) (2019-07-10)
-- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.12.en-US.linux-x86_64.tar.bz2 
-- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.12%20Setup.dmg
-- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.12%20Setup.exe
-- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.12_English.paf.exe
+- Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.12.en-US.linux-x86_64.tar.bz2 sha256 `c91b4c195e05e874ff43850c421336f0737937abd95cfe604390589b11399d29`
+- macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.12%20Setup.dmg sha256 `7ad44ec8d1442bbf53a1e28919fe5c3e408bb1544b4b251b377a1676ddceb79f`
+- Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.12%20Setup.exe sha256 `984a5f5cfb635c40ce3e69862aa1e1f42bbabb20470f563e9f98e464dd02c605`
+- Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.12_English.paf.exe sha256 `afc27363e7956dd77c14a37d6da7e723113cf9b75149c45e67610ead058f446a`
 
 ## master
 
@@ -562,6 +562,15 @@
 - Linux https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/Linux/waterfox-68.0a1.en-US.linux-x86_64.tar.bz2 SHA256 `6ed7b01d35e8ffa7cc6a238afce7f654aae64683ff47aa77d40f78acd7151c45`
 - macOS https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/Darwin/Waterfox%2068.0a1%20Setup.dmg SHA256 `58bcf2094c2f86f45d6de13d18faef0d9dc98b5aa6b6cc4da17aa7cfc519a059`
 - Windows https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/WINNT/Waterfox%2068.0a1%20Setup.exe SHA256 `129dd3662c189e64c0de7a4a7f7040f4472e73dbe0549e513d8ec5614c0a681d`
+
+### 68.0a2
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/68.0a1...68.0a2)
+- Windows https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/WINNT/Waterfox%2068.0a2%20Setup.exe SHA256 `35f22c6649cfae8c79c3ec159a2abe88565bf74bd7cdb7a044a13e32455edd76`
+
+## gecko 68
+
+- https://github.com/MrAlex94/Waterfox/compare/68.0a2...gecko68
 
 ## Notes
 
