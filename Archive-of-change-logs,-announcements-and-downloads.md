@@ -550,7 +550,7 @@
 
 ## master
 
-- https://github.com/MrAlex94/Waterfox/compare/56.2.11...master
+- https://github.com/MrAlex94/Waterfox/compare/56.2.12...master
 
 ## 68
 
