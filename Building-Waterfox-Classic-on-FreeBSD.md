@@ -29,6 +29,7 @@ As root, with a 13.0-CURRENT jail named _head_:
 `patch-bug1393235`
 
 - Mozilla bug [1393235 - Fix improper usages of string functions](https://bugzilla.mozilla.org/show_bug.cgi?id=1393235)
+- https://svnweb.freebsd.org/ports/head/www/waterfox/files/patch-bug1393235?view=markup&pathrev=480899
 - fails to apply cleanly (56.2.13)
 
 `patch-bug1395486`
