@@ -30,7 +30,7 @@ As root, with a 13.0-CURRENT jail named _head_:
 
 - Mozilla bug [1393235 - Fix improper usages of string functions](https://bugzilla.mozilla.org/show_bug.cgi?id=1393235)
 - https://svnweb.freebsd.org/ports/head/www/waterfox/files/patch-bug1393235?view=markup&pathrev=480899
-- fails to apply cleanly (56.2.13)
+- https://github.com/MrAlex94/Waterfox/commit/7ded5ffc4822557e04186eb1fb678fe43e99a53a (committed 2019-08-16)
 
 `patch-bug1395486`
 
@@ -42,6 +42,7 @@ As root, with a 13.0-CURRENT jail named _head_:
 
 - Mozilla bug [1433747 - --enable-rust-simd fails to build for -C target-cpu with AVX2](https://bugzilla.mozilla.org/show_bug.cgi?id=1433747)
 - https://svnweb.freebsd.org/ports/head/www/waterfox/files/patch-bug1433747?view=markup&pathrev=480899
+- bug 1433747 was mentioned at https://github.com/MrAlex94/Waterfox/pull/508#pullrequestreview-110134810 (2018-04-06)
 - fails to apply cleanly (56.2.12) – I can't tell why, maybe https://github.com/MrAlex94/Waterfox/pull/1043 (merged) made this patch redundant.
 
 `patch-bug1447519`
