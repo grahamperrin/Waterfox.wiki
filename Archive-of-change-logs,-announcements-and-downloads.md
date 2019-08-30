@@ -566,7 +566,7 @@
 
 ### 68.0a1
 
-- [announcement](https://www.waterfox.net/blog/waterfox-68.0a1-release-download/)
+- [announcement](https://www.waterfox.net/blog/waterfox-68.0a1-release-download/) (2019-05-07)
 - Linux https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/Linux/waterfox-68.0a1.en-US.linux-x86_64.tar.bz2 SHA256 `6ed7b01d35e8ffa7cc6a238afce7f654aae64683ff47aa77d40f78acd7151c45`
 - macOS https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/Darwin/Waterfox%2068.0a1%20Setup.dmg SHA256 `58bcf2094c2f86f45d6de13d18faef0d9dc98b5aa6b6cc4da17aa7cfc519a059`
 - Windows https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/WINNT/Waterfox%2068.0a1%20Setup.exe SHA256 `129dd3662c189e64c0de7a4a7f7040f4472e73dbe0549e513d8ec5614c0a681d`
