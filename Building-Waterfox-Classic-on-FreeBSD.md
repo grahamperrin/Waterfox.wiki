@@ -1,4 +1,4 @@
-## Using [poudriere](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/ports-poudriere.html) to build non-maintained [www/waterfox](https://www.freshports.org/www/waterfox/) 56.2.13
+## Using [poudriere](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/ports-poudriere.html) to build non-maintained [www/waterfox](https://www.freshports.org/www/waterfox/) 56.2.14
 
 As root, with a 13.0-CURRENT jail named _head_: 
 
@@ -8,12 +8,12 @@ As root, with a 13.0-CURRENT jail named _head_:
 4. `echo 'USE_MOZILLA += -vpx' > www/waterfox/Makefile.local`
 5. `sed -i '' 's/www\/waterfox/#\ www\/waterfox/' MOVED`
 6. `grep 2018-09-29 MOVED`
-7. `sed -i '' 's/56\.2\.3/56.2.13/; /PORTREVISION/d' www/waterfox/Makefile`
+7. `sed -i '' 's/56\.2\.3/56.2.14/; /PORTREVISION/d' www/waterfox/Makefile`
 8. `make makesum -C www/waterfox`
 9. **note** any vulnerability – refer to https://vuxml.freebsd.org/freebsd/pkg-waterfox.html
 10. `make DISABLE_VULNERABILITIES=yes makesum -C www/waterfox`
 11. `mkdir -p www/waterfox/files/setaside/`
-12. `find www/waterfox/files \( -name "patch-config-baseconfig.mk" -or -name "patch-bug1393235" -or -name "patch-bug1395486" -or -name "patch-bug1433747" -or -name "patch-bug1447519" -or -name "patch-bug1453127" -or -name "patch-bug1466606" \) -exec mv {} www/waterfox/files/setaside/ \;`
+12. `find www/waterfox/files \( -name "patch-config-baseconfig.mk" -or -name "patch-bug1384121" -or -name "patch-bug1393235" -or -name "patch-bug1395486" -or -name "patch-bug1433747" -or -name "patch-bug1447519" -or -name "patch-bug1453127" -or -name "patch-bug1466606" \) -exec mv {} www/waterfox/files/setaside/ \;`
 13. `ls -hl www/waterfox/files/setaside/`
 14. **note** the settting aside of patches
 15. **patch** `/usr/local/poudriere/ports/default/Mk/bsd.gecko.mk` as shown at https://lists.freebsd.org/pipermail/freebsd-gecko/2019-April/009256.html
@@ -25,6 +25,10 @@ As root, with a 13.0-CURRENT jail named _head_:
 
 - https://svnweb.freebsd.org/ports/head/www/waterfox/files/patch-config-baseconfig.mk?view=markup&pathrev=480899
 - fails to apply cleanly (56.2.12)
+
+`patch-bug1384121`
+
+- fails to apply cleanly (56.2.14)
 
 `patch-bug1393235`
 
