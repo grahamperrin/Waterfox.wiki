@@ -16,8 +16,9 @@ As root, with a 13.0-CURRENT jail named _head_:
 12. `find www/waterfox/files \( -name "patch-config-baseconfig.mk" -or -name "patch-bug1384121" -or -name "patch-bug1393235" -or -name "patch-bug1395486" -or -name "patch-bug1433747" -or -name "patch-bug1447519" -or -name "patch-bug1453127" -or -name "patch-bug1466606" \) -exec mv {} www/waterfox/files/setaside/ \;`
 13. `ls -hl www/waterfox/files/setaside/`
 14. **note** the settting aside of patches
-15. **patch** `/usr/local/poudriere/ports/default/Mk/bsd.gecko.mk` as shown at https://lists.freebsd.org/pipermail/freebsd-gecko/2019-April/009256.html
-16. `poudriere bulk -C -j head www/waterfox`
+15. `wget --output-document=www/waterfox/files/patch-bug1575876 https://gist.github.com/grahamperrin/b8ac515b57a52a9aaa00d6ecf268fe81/raw/f8393c40d68f86365209ac3bf1eb4d4d802635bc/patch-bug1575876`
+16. **patch** `/usr/local/poudriere/ports/default/Mk/bsd.gecko.mk` as shown at https://lists.freebsd.org/pipermail/freebsd-gecko/2019-April/009256.html
+17. `poudriere bulk -C -j head www/waterfox`
 
 ### Patches set aside
 
