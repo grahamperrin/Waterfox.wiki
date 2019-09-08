@@ -559,6 +559,7 @@
 ### 56.2.14
 
 - [change log](https://github.com/MrAlex94/waterfox/compare/56.2.13...56.2.14)
+- [announcement](https://www.waterfox.net/blog/waterfox-56.2.14-release-download/) (2019-09-03)
 - Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-56.2.14.en-US.linux-x86_64.tar.bz2 sha256 `aed34cd7f501ebd1abf9a0fed8a3fd0e1f6f616b5c669db5cb81f32ba7759a68`
 - macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%2056.2.14%20Setup.dmg sha256 `c9df511b7a9474a123f2eba456332744e9bdd8ef0a9fae464441932a6f655bd0`
 - Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.14%20Setup.exe sha256 `818494cea04fe461191ca1a4314dcc3cec32b8a17875353d625dbb21d0c674af`
@@ -583,6 +584,12 @@
 
 - [change log](https://github.com/MrAlex94/waterfox/compare/68.0a1...68.0a2)
 - Windows https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/WINNT/Waterfox%2068.0a2%20Setup.exe SHA256 `35f22c6649cfae8c79c3ec159a2abe88565bf74bd7cdb7a044a13e32455edd76`
+
+### 68.0b1
+
+- Linux https://storage-waterfox.netdna-ssl.com/Waterfox/release/Linux/waterfox-68.0b1.en-US.linux-x86_64.tar.bz2 SHA256 `71e77aea048515a63f218d84559f3f49ca1e79a5729ef3b81ae0c622f95baccd`
+- macOS https://storage-waterfox.netdna-ssl.com/Waterfox/release/Darwin/Waterfox%2068.0b1%20Setup.dmg SHA256 `e236e36af09b230d254a64e2a3e3963770f3458f6a16be50203083f10b1e0323`
+- Windows https://storage-waterfox.netdna-ssl.com/Waterfox/release/WINNT/Waterfox%2068.0b1%20Setup.exe SHA256 `007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b`
 
 ## gecko 68: changes since 68.0a2
 
