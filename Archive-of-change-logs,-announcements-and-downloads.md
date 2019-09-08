@@ -1,3 +1,5 @@
+# Waterfox Classic
+
 ## 4
 
 - Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%204.0%20Setup.exe
@@ -569,6 +571,8 @@
 
 - https://github.com/MrAlex94/Waterfox/compare/56.2.14...master
 
+# Waterfox Current
+
 ## 68
 
 - [documentation announcement](https://twitter.com/Waterfoxproject/status/1123632538231164929) (pre-alpha)
@@ -587,15 +591,15 @@
 
 ### 68.0b1
 
-- Linux https://storage-waterfox.netdna-ssl.com/Waterfox/release/Linux/waterfox-68.0b1.en-US.linux-x86_64.tar.bz2 SHA256 `71e77aea048515a63f218d84559f3f49ca1e79a5729ef3b81ae0c622f95baccd`
-- macOS https://storage-waterfox.netdna-ssl.com/Waterfox/release/Darwin/Waterfox%2068.0b1%20Setup.dmg SHA256 `e236e36af09b230d254a64e2a3e3963770f3458f6a16be50203083f10b1e0323`
-- Windows https://storage-waterfox.netdna-ssl.com/Waterfox/release/WINNT/Waterfox%2068.0b1%20Setup.exe SHA256 `007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b`
+- Linux https://storage-waterfox.netdna-ssl.com/Waterfox/release/Linux/waterfox-68.0b1.en-US.linux-x86_64.tar.bz2 SHA256 `71e77aea048515a63f218d84559f3f49ca1e79a5729ef3b81ae0c622f95baccd` VirusTotal https://www.virustotal.com/gui/file/71e77aea048515a63f218d84559f3f49ca1e79a5729ef3b81ae0c622f95baccd/detection
+- macOS https://storage-waterfox.netdna-ssl.com/Waterfox/release/Darwin/Waterfox%2068.0b1%20Setup.dmg SHA256 `e236e36af09b230d254a64e2a3e3963770f3458f6a16be50203083f10b1e0323` VirusTotal https://www.virustotal.com/gui/file/e236e36af09b230d254a64e2a3e3963770f3458f6a16be50203083f10b1e0323/detection
+- Windows https://storage-waterfox.netdna-ssl.com/Waterfox/release/WINNT/Waterfox%2068.0b1%20Setup.exe SHA256 `007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b` VirusTotal https://www.virustotal.com/gui/file/007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b/detection
 
 ## gecko 68: changes since 68.0a2
 
 - https://github.com/MrAlex94/Waterfox/compare/68.0a2...gecko68
 
-## Notes
+# Notes
 
 E&OE. Not intended to be comprehensive. 
 
