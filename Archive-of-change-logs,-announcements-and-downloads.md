@@ -586,11 +586,14 @@
 
 ### 68.0a2
 
+- tagged but not announced
 - [change log](https://github.com/MrAlex94/waterfox/compare/68.0a1...68.0a2)
 - Windows https://storage-waterfox.netdna-ssl.com/Waterfox/aurora/WINNT/Waterfox%2068.0a2%20Setup.exe SHA256 `35f22c6649cfae8c79c3ec159a2abe88565bf74bd7cdb7a044a13e32455edd76` | [VirusTotal](https://www.virustotal.com/gui/file/35f22c6649cfae8c79c3ec159a2abe88565bf74bd7cdb7a044a13e32455edd76/detection)
 
 ### 68.0b1
 
+- not tagged
+- **not announced**
 - Linux https://storage-waterfox.netdna-ssl.com/Waterfox/release/Linux/waterfox-68.0b1.en-US.linux-x86_64.tar.bz2 SHA256 `71e77aea048515a63f218d84559f3f49ca1e79a5729ef3b81ae0c622f95baccd` | [VirusTotal](https://www.virustotal.com/gui/file/71e77aea048515a63f218d84559f3f49ca1e79a5729ef3b81ae0c622f95baccd/detection)
 - macOS https://storage-waterfox.netdna-ssl.com/Waterfox/release/Darwin/Waterfox%2068.0b1%20Setup.dmg SHA256 `e236e36af09b230d254a64e2a3e3963770f3458f6a16be50203083f10b1e0323` | [VirusTotal](https://www.virustotal.com/gui/file/e236e36af09b230d254a64e2a3e3963770f3458f6a16be50203083f10b1e0323/detection)
 - Windows https://storage-waterfox.netdna-ssl.com/Waterfox/release/WINNT/Waterfox%2068.0b1%20Setup.exe SHA256 `007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b` | [VirusTotal](https://www.virustotal.com/gui/file/007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b/detection)
