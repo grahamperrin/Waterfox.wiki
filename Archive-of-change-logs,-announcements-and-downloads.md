@@ -593,10 +593,11 @@
 ### 68.0b1
 
 - not tagged
-- **not announced**
+- **not yet announced**
 - Linux https://storage-waterfox.netdna-ssl.com/Waterfox/release/Linux/waterfox-68.0b1.en-US.linux-x86_64.tar.bz2 SHA256 `71e77aea048515a63f218d84559f3f49ca1e79a5729ef3b81ae0c622f95baccd` | [VirusTotal](https://www.virustotal.com/gui/file/71e77aea048515a63f218d84559f3f49ca1e79a5729ef3b81ae0c622f95baccd/detection)
 - macOS https://storage-waterfox.netdna-ssl.com/Waterfox/release/Darwin/Waterfox%2068.0b1%20Setup.dmg SHA256 `e236e36af09b230d254a64e2a3e3963770f3458f6a16be50203083f10b1e0323` | [VirusTotal](https://www.virustotal.com/gui/file/e236e36af09b230d254a64e2a3e3963770f3458f6a16be50203083f10b1e0323/detection)
-- Windows https://storage-waterfox.netdna-ssl.com/Waterfox/release/WINNT/Waterfox%2068.0b1%20Setup.exe SHA256 `007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b` | [VirusTotal](https://www.virustotal.com/gui/file/007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b/detection)
+- Windows (20190907162938) <strike>https://storage-waterfox.netdna-ssl.com/Waterfox/release/WINNT/Waterfox%2068.0b1%20Setup.exe</strike> SHA256 `007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b` | [VirusTotal](https://www.virustotal.com/gui/file/007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b/detection)
+- Windows (20190908151900) https://storage-waterfox.netdna-ssl.com/Waterfox/beta/WINNT/Waterfox%2068.0b1%20Setup.exe SHA256 `881b36bcc306e2366ace89f33987e08526526cf2a7eec3bc4802fddcba8342e6` | [VirusTotal](https://www.virustotal.com/gui/file/881b36bcc306e2366ace89f33987e08526526cf2a7eec3bc4802fddcba8342e6/detection)
 
 ## gecko 68: changes since 68.0a2
 
