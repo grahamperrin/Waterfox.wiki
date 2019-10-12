@@ -567,7 +567,7 @@
 - Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.14%20Setup.exe sha256 `818494cea04fe461191ca1a4314dcc3cec32b8a17875353d625dbb21d0c674af` | [VirusTotal](https://www.virustotal.com/gui/file/818494cea04fe461191ca1a4314dcc3cec32b8a17875353d625dbb21d0c674af/detection)
 - Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.14_English.paf.exe sha256 `4f7256697d5fe15806dd4e197d8c593e4a533a9067c086ddd839a5e36db07f22` | [VirusTotal](https://www.virustotal.com/gui/file/4f7256697d5fe15806dd4e197d8c593e4a533a9067c086ddd839a5e36db07f22/detection) – NB the initial distribution of the installer for 56.2.14 appears to install outdated 56.2.12
 
-## classic: changes since 56.2.14
+## Recent commits to `classic`
 
 - https://github.com/MrAlex94/Waterfox/compare/56.2.14...classic
 
@@ -598,7 +598,7 @@
 - Windows (20190907162938) <strike>https://storage-waterfox.netdna-ssl.com/Waterfox/release/WINNT/Waterfox%2068.0b1%20Setup.exe</strike> SHA256 `007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b` | [VirusTotal](https://www.virustotal.com/gui/file/007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b/detection)
 - Windows (20190908151900) https://storage-waterfox.netdna-ssl.com/Waterfox/beta/WINNT/Waterfox%2068.0b1%20Setup.exe SHA256 `881b36bcc306e2366ace89f33987e08526526cf2a7eec3bc4802fddcba8342e6` | [VirusTotal](https://www.virustotal.com/gui/file/881b36bcc306e2366ace89f33987e08526526cf2a7eec3bc4802fddcba8342e6/detection)
 
-## current: changes since 68.0a2
+## Recent commits to `current`
 
 - https://github.com/MrAlex94/Waterfox/compare/68.0a2...current
 
