@@ -567,9 +567,20 @@
 - Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%2056.2.14%20Setup.exe sha256 `818494cea04fe461191ca1a4314dcc3cec32b8a17875353d625dbb21d0c674af` | [VirusTotal](https://www.virustotal.com/gui/file/818494cea04fe461191ca1a4314dcc3cec32b8a17875353d625dbb21d0c674af/detection)
 - Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_56.2.14_English.paf.exe sha256 `4f7256697d5fe15806dd4e197d8c593e4a533a9067c086ddd839a5e36db07f22` | [VirusTotal](https://www.virustotal.com/gui/file/4f7256697d5fe15806dd4e197d8c593e4a533a9067c086ddd839a5e36db07f22/detection) – NB the initial distribution of the installer for 56.2.14 appears to install outdated 56.2.12
 
+### 2019.10-classic
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/56.2.14...2019.10-classic)
+- [announcement](https://www.waterfox.net/blog/waterfox-2019.10-release-download/) (2019-10-15)
+- Linux …
+- macOS build … https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202019.10%20Setup.dmg SHA256 `3717993747e8f34c64a70d3449d7c6fd54b9a4dfbf2c2f911f4352c985379a1b` | [VirusTotal](https://www.virustotal.com/gui/file/3717993747e8f34c64a70d3449d7c6fd54b9a4dfbf2c2f911f4352c985379a1b/detection)
+- Windows build 20191014144542 SHA256 `849d5ae135f173031507c92e308be72603573be52735cf5be2638c1a0b4690da` | [VirusTotal](https://www.virustotal.com/gui/file/849d5ae135f173031507c92e308be72603573be52735cf5be2638c1a0b4690da/detection)
+- Windows build 20191016181224 SHA256 `07717f88a7532f7b2cdd03e6f77a84b79fa9746b742c40e93d0e47e538059b0b` | [VirusTotal](https://www.virustotal.com/gui/file/07717f88a7532f7b2cdd03e6f77a84b79fa9746b742c40e93d0e47e538059b0b/detection)
+- Windows (portable) …
+
+
 ## Recent commits to `classic`
 
-- https://github.com/MrAlex94/Waterfox/compare/56.2.14...classic
+- https://github.com/MrAlex94/Waterfox/compare/2019.10-classic...classic
 
 # Waterfox Current
 
@@ -598,9 +609,17 @@
 - Windows (20190907162938) <strike>https://storage-waterfox.netdna-ssl.com/Waterfox/release/WINNT/Waterfox%2068.0b1%20Setup.exe</strike> SHA256 `007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b` | [VirusTotal](https://www.virustotal.com/gui/file/007b16fa2f34ff3ca38543af45fe238a16418aeffee3ff2ca1d6a70a3b2c1d9b/detection)
 - Windows (20190908151900) https://storage-waterfox.netdna-ssl.com/Waterfox/beta/WINNT/Waterfox%2068.0b1%20Setup.exe SHA256 `881b36bcc306e2366ace89f33987e08526526cf2a7eec3bc4802fddcba8342e6` | [VirusTotal](https://www.virustotal.com/gui/file/881b36bcc306e2366ace89f33987e08526526cf2a7eec3bc4802fddcba8342e6/detection)
 
+### 2019.10-current
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/68.0a2...2019.10-current)
+- [announcement](https://www.waterfox.net/blog/waterfox-2019.10-release-download/) (2019-10-15)
+- Linux …
+- macOS …
+- Windows build 20191011232540 https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202019.10%20Setup.exe SHA256 `1af7218d3172fdeb555c2e0a3b8d49e6365383503f8da940b2ace1c086f60ba2` | [VirusTotal](https://www.virustotal.com/gui/file/1af7218d3172fdeb555c2e0a3b8d49e6365383503f8da940b2ace1c086f60ba2/detection)
+
 ## Recent commits to `current`
 
-- https://github.com/MrAlex94/Waterfox/compare/68.0a2...current
+- https://github.com/MrAlex94/Waterfox/compare/2019.10-current...current
 
 # Notes
 
