@@ -613,7 +613,7 @@
 
 - [change log](https://github.com/MrAlex94/waterfox/compare/68.0a2...2019.10-current)
 - [announcement](https://www.waterfox.net/blog/waterfox-2019.10-release-download/) (2019-10-15)
-- Linux …
+- Linux build 20191015121210 https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-current-2019.10.en-US.linux-x86_64.tar.bz2 SHA256 `9967f1c9031cb884658ec0b8fe80cd3348b4baccb8187162ae7a2df110f7cf5a` | [VirusTotal](https://www.virustotal.com/gui/file/9967f1c9031cb884658ec0b8fe80cd3348b4baccb8187162ae7a2df110f7cf5a/detection)
 - macOS …
 - Windows build 20191011232540 https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202019.10%20Setup.exe SHA256 `1af7218d3172fdeb555c2e0a3b8d49e6365383503f8da940b2ace1c086f60ba2` | [VirusTotal](https://www.virustotal.com/gui/file/1af7218d3172fdeb555c2e0a3b8d49e6365383503f8da940b2ace1c086f60ba2/detection)
 
