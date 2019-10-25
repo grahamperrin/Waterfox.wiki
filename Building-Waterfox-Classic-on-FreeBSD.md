@@ -1,6 +1,6 @@
 ## Using [poudriere](https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/ports-poudriere.html) to build non-maintained [www/waterfox](https://www.freshports.org/www/waterfox/) 56.2.14
 
-As root, with a 13.0-CURRENT jail named _head_: 
+As root, with a 13.0-CURRENT jail named _head_, 2019-09-05 (note, this routine was **invalidated** by subsequent changes to ports): 
 
 1. `cd /usr/local/poudriere/ports/default`
 2. `rm -r www/waterfox`
@@ -19,6 +19,12 @@ As root, with a 13.0-CURRENT jail named _head_:
 15. `wget --output-document=www/waterfox/files/patch-bug1575876 https://gist.github.com/grahamperrin/b8ac515b57a52a9aaa00d6ecf268fe81/raw/f8393c40d68f86365209ac3bf1eb4d4d802635bc/patch-bug1575876`
 16. **patch** `/usr/local/poudriere/ports/default/Mk/bsd.gecko.mk` as shown at https://lists.freebsd.org/pipermail/freebsd-gecko/2019-April/009256.html
 17. `poudriere bulk -C -j head www/waterfox`
+
+### Additional patch
+
+`patch-bug1575876`
+
+- Mozilla bug [1575876 - Unbreak build on FreeBSD after libc++ changes](https://bugzilla.mozilla.org/show_bug.cgi?id=1575876)
 
 ### Patches set aside
 
