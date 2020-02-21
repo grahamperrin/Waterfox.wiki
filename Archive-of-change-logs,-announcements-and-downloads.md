@@ -585,6 +585,18 @@
 - Windows build 20191022125504 https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202019.10%20Setup.exe SHA256 `3f58d5a5b1379323729ccb75374e1213c4ad7b4209f63ead1d5e3c2c0c00538f` | [VirusTotal](https://www.virustotal.com/gui/file/3f58d5a5b1379323729ccb75374e1213c4ad7b4209f63ead1d5e3c2c0c00538f/detection)
 - Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2019.10_English.paf.exe SHA256 `469bb6626b49c50e46e0b1f547883edf4af5dcca7e061f11c71fe607a10e8897` | [VirusTotal](https://www.virustotal.com/gui/file/469bb6626b49c50e46e0b1f547883edf4af5dcca7e061f11c71fe607a10e8897/detection)
 
+### 2019.12-classic
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/2019.10-classic-1...2019.12-classic)
+
+### 2020.01-classic
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/2019.12-classic...2020.01-classic)
+
+### 2020.02-classic
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/2020.01-classic...2020.02-classic)
+
 ## Recent commits to `classic`
 
 - https://github.com/MrAlex94/Waterfox/compare/2019.10-classic-1...classic
@@ -630,6 +642,14 @@
 - Linux build 20191023104314 https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-current-2019.10.en-US.linux-x86_64.tar.bz2 SHA256 `03b0ab4e89787fbbc513c55f9c85c8cd7e2063c2bcd66cbe3ca4e2b56fcf31d1` | [VirusTotal](https://www.virustotal.com/gui/file/03b0ab4e89787fbbc513c55f9c85c8cd7e2063c2bcd66cbe3ca4e2b56fcf31d1/detection)
 - macOS build 20191023161817 https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Current%202019.10%20Setup.dmg SHA256 `69ff0aca4cd0e58fe583c3807e002f3e5fc460e6de8a5a41413bb50785cfb8b9` | [VirusTotal](https://www.virustotal.com/gui/file/69ff0aca4cd0e58fe583c3807e002f3e5fc460e6de8a5a41413bb50785cfb8b9/detection)
 - Windows build 20191022131008 https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202019.10%20Setup.exe SHA256 `d208a40ad818a526da8b8ab8cb43a084658172fea6393a785b3f7a29c00e1f1a` | [VirusTotal](https://www.virustotal.com/gui/file/d208a40ad818a526da8b8ab8cb43a084658172fea6393a785b3f7a29c00e1f1a/detection)
+
+### 2020.01-current
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/2019.10-current-1...2020.01-current)
+
+### 2020.02-current
+
+- [change log](https://github.com/MrAlex94/waterfox/compare/2020.01-current...2020.02-current)
 
 ## Recent commits to `current`
 
