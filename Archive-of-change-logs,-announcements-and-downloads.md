@@ -599,7 +599,7 @@
 
 ## Recent commits to `classic`
 
-- https://github.com/MrAlex94/Waterfox/compare/2019.10-classic-1...classic
+- https://github.com/MrAlex94/Waterfox/compare/2020.02-classic...classic
 
 # Waterfox Current
 
@@ -653,7 +653,7 @@
 
 ## Recent commits to `current`
 
-- https://github.com/MrAlex94/Waterfox/compare/2019.10-current-1...current
+- https://github.com/MrAlex94/Waterfox/compare/2020.02-current...current
 
 # Notes
 
