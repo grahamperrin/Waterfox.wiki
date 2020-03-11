@@ -677,6 +677,7 @@
 ### 2020.02-current
 
 * [change log](https://github.com/MrAlex94/waterfox/compare/2020.01-current...2020.02-current)
+* [announcement](https://www.waterfox.net/blog/waterfox-2020.02-release/) (2020-02-13)
 * Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-current-2020.02.en-US.linux-x86_64.tar.bz2
 * macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Current%202020.02%20Setup.dmg
 * Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202020.02%20Setup.exe
