@@ -612,7 +612,7 @@
 ### 2020.02.1-classic
 
 * change log …
-* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.02.1en-US.linux-x86_64.tar.bz2
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.02.1.en-US.linux-x86_64.tar.bz2
 * macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.02.1%20Setup.dmg
 * Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.02.1%20Setup.exe
 * Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2020.02.1_English.paf.exe
