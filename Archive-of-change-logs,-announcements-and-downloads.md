@@ -595,14 +595,14 @@
 
 ### 2020.01-classic
 
-* [change log](https://github.com/MrAlex94/waterfox/compare/2019.12-classic...2020.01-classic)
+* <strike>[change log](https://github.com/MrAlex94/waterfox/compare/2019.12-classic...2020.01-classic)</strike> – the log originally linked from here would have been bugged by https://github.com/MrAlex94/Waterfox/issues/1383
 * Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.01.en-US.linux-x86_64.tar.bz2
 * macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.01%20Setup.dmg
 * Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.01%20Setup.exe
 
 ### 2020.02-classic
 
-* [change log](https://github.com/MrAlex94/waterfox/compare/2020.01-classic...2020.02-classic)
+* change log deferred – https://github.com/MrAlex94/Waterfox/issues/1383
 * Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.02.en-US.linux-x86_64.tar.bz2
 * macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.02%20Setup.dmg
 * Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.02%20Setup.exe
@@ -610,7 +610,7 @@
 
 ### 2020.02.1-classic
 
-* change log …
+* change log deferred – https://github.com/MrAlex94/Waterfox/issues/1383
 * Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.02.1.en-US.linux-x86_64.tar.bz2
 * macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.02.1%20Setup.dmg
 * Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.02.1%20Setup.exe
