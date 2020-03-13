@@ -621,19 +621,21 @@
 
 ### 2020.03-classic
 
+* [change log](https://github.com/MrAlex94/waterfox/compare/2020.02-classic...2020.03-classic)
+* [announcement](https://www.waterfox.net/blog/waterfox-2020.03-release/) (2020-03-11)
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.03.en-US.linux-x86_64.tar.bz2
+* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.03%20Setup.dmg
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.03%20Setup.exe 
+* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2020.03_English.paf.exe
+
+### 2020.03.1-classic
+
 * [change log](https://github.com/MrAlex94/waterfox/compare/2020.03-classic...2020.03.1-classic)
 * [discussed](https://www.reddit.com/r/waterfox/comments/fhcnsm/buggy_update_202003/fkcxiek/) (2020-03-13) but not blogged
 * Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.03.1.en-US.linux-x86_64.tar.bz2
 * macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.03.1%20Setup.dmg
-* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.03%20Setup.exe
-* Windows (portable) 
-
-### 2020.03.1-classic
-
-* Linux
-* macOS
-* Windows 
-* Windows (portable)
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.03.1%20Setup.exe
+* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2020.03.1_English.paf.exe
 
 ## Recent commits to `classic`
 
@@ -697,7 +699,7 @@
 * macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Current%202020.02%20Setup.dmg
 * Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202020.02%20Setup.exe
 
-### 2020.02-current
+### 2020.03-current
 
 * [change log](https://github.com/MrAlex94/waterfox/compare/2020.02-current...2020.03-current)
 * [announcement](https://www.waterfox.net/blog/waterfox-2020.03-release/) (2020-03-11)
