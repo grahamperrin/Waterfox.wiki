@@ -589,53 +589,53 @@
 
 * [change log](https://github.com/MrAlex94/waterfox/compare/2019.10-classic-1...2019.12-classic)
 * [announcement](https://www.waterfox.net/blog/waterfox-2019.12-release/) (2019-12-09)
-* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2019.12.en-US.linux-x86_64.tar.bz2
-* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202019.12%20Setup.dmg
-* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202019.12%20Setup.exe
-* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2019.12_English.paf.exe
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2019.12.en-US.linux-x86_64.tar.bz2 SHA256 `3b26a2eb15da57fe890257810a1fc14c0394fc8d7874c71ec603a3e05a18b76c`
+* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202019.12%20Setup.dmg SHA256 `d23718a9919ffa8c39241e592086ccda4dac30f8304914d83706f0b8182585bf`
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202019.12%20Setup.exe SHA256 `c1abf2274a9e96b262647bb4c2712540e6ab391a1066fc5611aaf3477d7a5dd1`
+* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2019.12_English.paf.exe SHA256 `f33e84634cbc759f424015bef6bec76b8a103d652c9aa6bb8962d81c995c05bf`
 
 ### 2020.01-classic
 
 * [change log](https://github.com/MrAlex94/waterfox/compare/2019.12-classic...2020.01-classic) <strike>– the log originally linked from here would have been bugged by https://github.com/MrAlex94/Waterfox/issues/1383</strike> 
 * [announcement](https://www.waterfox.net/blog/waterfox-2020.01-release/) (2020-01-10)
-* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.01.en-US.linux-x86_64.tar.bz2
-* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.01%20Setup.dmg
-* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.01%20Setup.exe
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.01.en-US.linux-x86_64.tar.bz2 SHA256 `a3afbfa6d1e9b13180a0b33910b62e40b32bac881995551e4eeaddfe3e3643a1`
+* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.01%20Setup.dmg SHA256 `26388f57b84150fe883cf541fcfcdb186415cfecb2e159a1568bb1d1f66a86db`
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.01%20Setup.exe SHA256 `c35b8fd95f39b4192a9badfdf1a0f7e60870617c4d4f335500e43336ddd351ad`
 
 ### 2020.02-classic
 
 * [change log](https://github.com/MrAlex94/waterfox/compare/2020.01-classic...2020.02-classic)
 * [announcement](https://www.waterfox.net/blog/waterfox-2020.02-release/) (2020-02-13)
-* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.02.en-US.linux-x86_64.tar.bz2
-* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.02%20Setup.dmg
-* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.02%20Setup.exe
-* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2020.02_English.paf.exe
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.02.en-US.linux-x86_64.tar.bz2 SHA256 `a3b5d62078fad09bd165d54af9c73d6928891aafab65d2cd7916eac19e6d6980`
+* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.02%20Setup.dmg SHA256 `9c27aac645c269e765229adeeb48dcd298aab3b578709c70f3b9acdfdad07275`
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.02%20Setup.exe SHA256 `76dad689919162f06ecef074974b4a10ffeec57e8db3ea1bc98b33d60ac4ee2e`
+* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2020.02_English.paf.exe SHA256 `WaterfoxPortable_2020.02_English.paf.exe`
 
 ### 2020.02.1-classic
 
 * [micro-blogged](https://twitter.com/Waterfoxproject/status/1230679695663882241) and [discussed](https://redd.it/f749i8) but not blogged
-* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.02.1.en-US.linux-x86_64.tar.bz2
-* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.02.1%20Setup.dmg
-* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.02.1%20Setup.exe
-* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2020.02.1_English.paf.exe
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.02.1.en-US.linux-x86_64.tar.bz2 SHA256 `fdb29a5504f378165a8c126772f419472ff3e4e058abe901f29068ff12ff521e`
+* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.02.1%20Setup.dmg SHA256 `fe4f53327582c8640b8540d28229eef9035740331be92888074f479c4fe2bd0a`
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.02.1%20Setup.exe SHA256 `a47f65b0606b9efab2af4912f92193d9fb71eb5268deb57c2cde5d7f3da24070`
+* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2020.02.1_English.paf.exe SHA256 `008e8dd4977b8978adec0bfa366f8ec1c58fd41a04a5dd46de63f5c3f0de3f65`
 
 ### 2020.03-classic
 
 * [change log](https://github.com/MrAlex94/waterfox/compare/2020.02-classic...2020.03-classic)
 * [announcement](https://www.waterfox.net/blog/waterfox-2020.03-release/) (2020-03-11)
-* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.03.en-US.linux-x86_64.tar.bz2
-* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.03%20Setup.dmg
-* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.03%20Setup.exe 
-* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2020.03_English.paf.exe
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.03.en-US.linux-x86_64.tar.bz2 SHA256 `…`
+* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.03%20Setup.dmg SHA256 `a3cc65a250e2a1eac31c8910915529054e5aa8c3a6a8b04afe56a63f87c3035f`
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.03%20Setup.exe SHA256 `82092de0fb5d905f8d100dc02cf0d474212e2e60bd961c61aff9b0a8761c628a`
+* Windows (portable) …
 
 ### 2020.03.1-classic
 
 * [change log](https://github.com/MrAlex94/waterfox/compare/2020.03-classic...2020.03.1-classic)
 * [discussed](https://www.reddit.com/r/waterfox/comments/fhcnsm/buggy_update_202003/fkcxiek/) (2020-03-13) but not blogged
-* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.03.1.en-US.linux-x86_64.tar.bz2
-* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.03.1%20Setup.dmg
-* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.03.1%20Setup.exe
-* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2020.03.1_English.paf.exe
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-classic-2020.03.1.en-US.linux-x86_64.tar.bz2 SHA256 `d67a12dd331e67f089143e831047cdf27706c53b4f58fb0658f708183458a41e`
+* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Classic%202020.03.1%20Setup.dmg SHA256 `609a80dd882650e9f60a348f2f69b1a2e5f3488fb90e337d3a15590afffd801f`
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Classic%202020.03.1%20Setup.exe SHA256 `219e4c2a37807b8cb6b98d5d390d3ae93a09100fd613da806359fa94a9ff383a`
+* Windows (portable) https://storage-waterfox.netdna-ssl.com/releases/win64/portable/WaterfoxPortable_2020.03.1_English.paf.exe SHA256 `85c4c97a4de7226edcb6f9859e4ec876cfcada8c85f6a888e3b4ffb39868e9b9`
 
 ## Recent commits to `classic`
 
@@ -687,25 +687,25 @@
 
 * [change log](https://github.com/MrAlex94/waterfox/compare/2019.10-current-1...2020.01-current)
 * [announcement](https://www.waterfox.net/blog/waterfox-2020.01-release/) (2020-01-10)
-* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-current-2020.01.en-US.linux-x86_64.tar.bz2
-* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Current%202020.01%20Setup.dmg
-* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202020.01%20Setup.exe
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-current-2020.01.en-US.linux-x86_64.tar.bz2 SHA256 `e4d829aad4c22a756cd5758003210f07f0f8b166de895b2339117ce4132bdc50`
+* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Current%202020.01%20Setup.dmg SHA256 `36227eee0cdbdd72f18a52775be6cc7d15a23097199664066ce9d9cdd735c6eb`
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202020.01%20Setup.exe SHA256 `b4e978746ca6695fd372d6181d0eae8c3e3b4463df11edc219a3bbed13d8467b`
 
 ### 2020.02-current
 
 * [change log](https://github.com/MrAlex94/waterfox/compare/2020.01-current...2020.02-current)
 * [announcement](https://www.waterfox.net/blog/waterfox-2020.02-release/) (2020-02-13)
-* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-current-2020.02.en-US.linux-x86_64.tar.bz2
-* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Current%202020.02%20Setup.dmg
-* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202020.02%20Setup.exe
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-current-2020.02.en-US.linux-x86_64.tar.bz2 SHA256 `23f3832093251987d3000ef182b804c347e2ab540f6dfd7183eec420236089ea`
+* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Current%202020.02%20Setup.dmg SHA256 `2c78b718c1cbc557ec142c74f1749f2e13096c7513052c930e6f5c33be0e5b21`
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202020.02%20Setup.exe SHA256 `72cdb93af5d1722325d0cc6bc6e69b224fd312d35a8aaa424591c62bc04416f8`
 
 ### 2020.03-current
 
 * [change log](https://github.com/MrAlex94/waterfox/compare/2020.02-current...2020.03-current)
 * [announcement](https://www.waterfox.net/blog/waterfox-2020.03-release/) (2020-03-11)
-* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-current-2020.03.en-US.linux-x86_64.tar.bz2
-* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Current%202020.03%20Setup.dmg
-* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202020.03%20Setup.exe
+* Linux https://storage-waterfox.netdna-ssl.com/releases/linux64/installer/waterfox-current-2020.03.en-US.linux-x86_64.tar.bz2 SHA256 `0aa372a14790cf79840d31864a49e01ae07396b7b28b103844780865e5b2feb5`
+* macOS https://storage-waterfox.netdna-ssl.com/releases/osx64/installer/Waterfox%20Current%202020.03%20Setup.dmg SHA256 `72361e1f3ec8f3b403b7508cb9b392533a196e04a926bc011b2e824bd7a9c554`
+* Windows https://storage-waterfox.netdna-ssl.com/releases/win64/installer/Waterfox%20Current%202020.03%20Setup.exe SHA256 `85a0916666523d1c8e4e4a749fb54472297a0660a2183b2ae0bd53b489cc6407`
 
 ## Recent commits to `current`
 
